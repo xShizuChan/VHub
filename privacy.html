@@ -16,47 +16,64 @@
 </header>
 <main class="doc">
 <h1>Privacy policy</h1>
-<p class="updated">Last updated: 22 December 2026</p>
+<p class="updated">Last updated: 25 December 2026</p>
 
 <p>VHub is an app that runs on your own Windows PC. This page says what VHub reads, what it keeps, and how you take its access away.</p>
 
 <h2>The short version</h2>
 <ul>
 <li>VHub has no account, no server of its own, no ads and no tracking.</li>
-<li>What VHub reads from the services you connect stays on your PC. The makers of VHub never receive it.</li>
-<li>VHub does not sell or share your data with anyone.</li>
+<li>The makers of VHub never receive what VHub reads from the services you connect.</li>
+<li>It stays on your PC, with four exceptions that are off until you switch them on: text to speech sends the words to be read out loud to the voice company you chose, unless the voice is one on your PC, what VHub writes in your Twitch chat and what it changes about your channel point rewards goes to Twitch, and the chat on your stream tells three emote services the number of your Twitch channel.</li>
+<li>VHub does not sell your data.</li>
 </ul>
 
 <h2>What VHub reads</h2>
 <p>VHub only connects to a service after you connect it yourself, and it asks each service for as little as it needs.</p>
 <ul>
-<li><strong>Twitch:</strong> your channel's chat messages, channel point redeems, follows, subscriptions, gift subs, bits and raids, with the name of the viewer who caused each one.</li>
+<li><strong>Twitch:</strong> your channel's chat messages, channel point redeems, follows, subscriptions, gift subs, bits, Power-ups and raids, with the name of the viewer who caused each one, which messages your moderators delete, how many followers you have, whether you are live, the list of your channel point rewards and the names of your channel's own Power-ups. VHub can only read, unless you let it write in your chat or manage your channel point rewards.</li>
 <li><strong>YouTube:</strong> your live stream's chat messages, Super Chats, Super Stickers, new and returning members and gifted memberships, with the name of the viewer who caused each one. VHub asks for read-only access (<code>youtube.readonly</code>). It cannot post, delete or change anything on your channel.</li>
-<li><strong>VTube Studio, OBS Studio and Streamlabs Desktop:</strong> these run on your PC. VHub reads what it needs to work with them, such as your model's position, and the names of your scenes and sources.</li>
+<li><strong>TikTok:</strong> what every visitor of your LIVE can see: chat messages, gifts, shares, new followers and new subscribers, with the name of the viewer who caused each one, and how many likes there are. VHub needs only your TikTok name for this. There is no sign-in, and VHub cannot post, delete or change anything.</li>
+<li><strong>VTube Studio, OBS Studio and Streamlabs Desktop:</strong> these run on your PC. VHub reads what it needs to work with them, such as your model's position, whether VTube Studio sees your face (yes or no, never a picture), and the names of your scenes and sources.</li>
 </ul>
 
 <h2>What VHub does with it</h2>
-<p>VHub uses these events to run the rules you made, for example to throw an item, play a sound or switch a scene. It shows recent events in its Activity list. That list is kept in memory only and is gone when you close VHub.</p>
+<p>VHub uses these events to run the rules you made, for example to throw an item, play a sound, switch a scene, read a message out loud, answer in your Twitch chat or show an alert, and to count for the goals and the subathon timer you made. An alert shows the viewer's name and what they wrote on your stream. If you switch on the chat on your stream, everyone there can read your viewers' messages with their names. A message goes when your moderators delete it, or after the time you set. VHub shows recent events in its Activity list. That list is kept in memory only and is gone when you close VHub.</p>
 
 <h2>What VHub keeps on your PC</h2>
 <ul>
-<li><strong>Your settings, rules and sounds,</strong> in files in your Windows user folder.</li>
-<li><strong>Your sign-ins,</strong> in Windows Credential Manager. They are never written to files or logs.</li>
-<li><strong>A backup, if you save one,</strong> as one file in your Documents folder. It holds your settings, rules, sounds and item pictures, and never your sign-ins. VHub does not send it anywhere.</li>
+<li><strong>Your settings, rules and sounds,</strong> in files in your Windows user folder. If you put viewers on your list of people to ignore, their names are part of your settings until you remove them, and of the backups VHub made before that.</li>
+<li><strong>Your sign-ins, and your keys for text to speech,</strong> in Windows Credential Manager. They are never written to files or logs.</li>
+<li><strong>The numbers of your goals and counters,</strong> and the time left on your subathon timer. They hold no viewers' names.</li>
+<li><strong>A summary of your last stream,</strong> so that you can see on the Home page who followed, subscribed, tipped, gave subs, raided or shared, which of your rules ran and what did not work. It holds viewers' names and numbers, and no messages. It is replaced when your next stream begins and deleted after 30 days, or when you press "Delete this summary" and leave VHub open for the few seconds in which you can undo that. VHub can only delete it while it runs, so if VHub is closed on that day, the summary goes the next time you open it.</li>
+<li><strong>Backups.</strong> VHub makes one by itself every week and before each update, keeps the last five in its own folder, and you can save one as a file in your Documents folder. A backup holds your settings (with the names on your list of people to ignore), rules, the numbers of your goals, sounds and item pictures, and never your sign-ins, your keys or the summary of your last stream. VHub does not send it anywhere.</li>
+<li><strong>The numbers of a few redeems,</strong> only while VHub cannot tell Twitch that they are done. They hold no names and go as soon as Twitch knows, or after 7 days.</li>
 <li><strong>A log file</strong> with technical messages, such as when a connection was made or lost. It does not contain chat messages.</li>
 </ul>
-<p>VHub does not keep a history of chat messages or viewers.</p>
+<p>VHub does not keep a history of chat messages or viewers. The only viewers' names it saves are the ones in the summary of your last stream and the ones you put on your list of people to ignore.</p>
 
 <h2>What leaves your PC</h2>
-<p>Only the requests VHub sends directly to the services you connected (Twitch and Google), to sign in and to read your events. Nothing is sent to the makers of VHub or to anyone else.</p>
+<p>Only the requests VHub sends directly to the services you connected (Twitch, Google and TikTok), to sign in and to read your events, what text to speech needs if you use it, what VHub writes in your Twitch chat and what it changes about your channel point rewards if you let it, what the chat on your stream needs for its emotes if you switch it on, and a question to this website about new versions. Nothing is sent to the makers of VHub or to anyone else.</p>
+<p><strong>New versions:</strong> when VHub starts, and then once a day, it asks this website for one number, the newest version of VHub. Without an answer it asks again every hour, and it also asks when you press the button for it in Settings. The question says nothing about you or your stream. This website is hosted by GitHub, which sees your internet address, as it does when you open this page (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>). You can switch the daily question off in VHub's Settings.</p>
+<p><strong>Text to speech</strong> reads nothing until one of your rules says so. With the voices of Windows, VOICEVOX or AivisSpeech everything stays on your PC. The other voices belong to companies on the internet, and you can only use them after you add your own key. From then on VHub sends the words to be read out loud to the company whose voice you chose. Those can be a viewer's name, their message and what they sent, such as 100 bits. If you let viewers pick the voice, they choose among the ones in your list. VHub sends no other viewer data. The sound that comes back is played and not kept. Each company handles what it gets by its own policy: <a href="https://elevenlabs.io/privacy-policy">ElevenLabs</a>, <a href="https://fish.audio/privacy/">Fish Audio</a>, <a href="https://www.microsoft.com/privacy/privacystatement">Microsoft Azure</a>, <a href="https://cloud.google.com/terms/cloud-privacy-notice">Google Cloud</a>, <a href="https://aws.amazon.com/privacy/">Amazon Polly</a>. For TTS.Monster we found no privacy policy, only its <a href="https://console.tts.monster/static/terms.html">terms</a>. ElevenLabs, Fish Audio and Amazon may use it to improve what they offer. Please tell your viewers that a computer voice of such a company reads their messages.</p>
+<p><strong>Writing in your Twitch chat</strong> is off until you allow it on Twitch's own page. VHub asks for that when you press "Let VHub write in my chat", when you tick the box for it on the Rewards page, and when you sign in to Twitch while one of your rules needs it. From then on, when one of your rules says so, VHub sends a message to your chat in your name. Everyone there can read it, and it can hold a viewer's name, what they typed and what they sent, such as 100 bits. For a shoutout VHub tells Twitch which channel to show, and asks Twitch for the channel behind a name that was typed after the command. While you are signed in to Twitch, VHub asks it once a minute whether you are live, and every 20 seconds while you have a timed rule that is on.</p>
+<p><strong>The chat on your stream</strong> is off until you switch it on. While it shows emotes, VHub asks 7TV, BetterTTV and FrankerFaceZ which words in your Twitch chat are emotes. They learn the number of your Twitch channel. They get no message and no viewer's name. Your streaming app loads the pictures from them and from Twitch, and like every website they see your internet address. Each of them handles that by its own policy: <a href="https://7tv.app/privacy">7TV</a>, <a href="https://betterttv.com/privacy">BetterTTV</a>, <a href="https://www.frankerfacez.com/privacy">FrankerFaceZ</a>. You can switch their emotes off on the Chat page and keep the chat.</p>
+<p><strong>Your channel point rewards</strong> can only be changed after you allow it on Twitch's own page. VHub asks for that when you press "Let VHub manage my rewards", when you tick the box for it on the Chat page, and when you sign in to Twitch while rewards made with VHub are on your channel. From then on VHub sends Twitch the rewards you make or change (name, cost, description, limits and whether the viewer types a text), which ones you switch on, switch off or delete, whether a reward is paused, and which redeems are done or get their points back. For the rewards it made, VHub also asks Twitch which redeems are still open. The answer holds the names of those viewers and what they typed. VHub uses it only to give points back and keeps none of those names or texts.</p>
+<p><strong>Buttons for a Stream Deck or Touch Portal</strong> work on your PC only. The plugin VHub adds to the Stream Deck app gets the names of your rules that are on and whether the queue is paused. For each key, the Stream Deck app keeps the name of the rule you picked in its own settings. A link you copy for another program can run one rule, and it works only on this PC.</p>
 <p><strong>The phone remote</strong> is off unless you switch it on. While it is on, VHub answers phones you paired on your own home network. It sends them how many actions are waiting, whether the queue is paused, whether VTube Studio is connected and the names of your rules that are on. Nothing of this goes to the internet. The connection inside your network is not encrypted, so only use it at home.</p>
 
 <h2>YouTube</h2>
 <p>VHub's YouTube features use YouTube API Services. By using them you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of your data is described in the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
-<p>Data from YouTube is used only while VHub runs, as described above, and is not stored.</p>
+<p>Data from YouTube is used only while VHub runs, as described above, and is not stored, with three exceptions:</p>
+<ul>
+<li>The summary of your last stream. It holds the names of new and returning members, of the people who gave memberships as a gift and how many, and of the people who sent Super Chats or Super Stickers and how much it was, and it counts the chat messages. It is deleted after 30 days, or the next time you open VHub if it is closed on that day.</li>
+<li>A name you put on your list of people to ignore yourself.</li>
+<li>What members, gifted memberships, Super Chats and Super Stickers added to the numbers of your goals.</li>
+</ul>
 
 <h2>Taking VHub's access away</h2>
 <ul>
+<li><strong>Text to speech:</strong> press Remove key on the Text to speech page. You can also delete the key on the company's own site.</li>
 <li><strong>In VHub:</strong> press Disconnect on the Connections page. VHub removes the sign-in from your PC and tells the service to end it.</li>
 <li><strong>At Google:</strong> remove VHub on your <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>.</li>
 <li><strong>At Twitch:</strong> remove VHub under <a href="https://www.twitch.tv/settings/connections">Settings, Connections</a>.</li>
